@@ -1,5 +1,3 @@
-# Welcome to the flagparse Documentation
-
 ## Basic Usage
 Create a class with appropriate attributes and automatically map a class to command.
 
