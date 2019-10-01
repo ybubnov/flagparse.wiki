@@ -36,6 +36,17 @@ Calc([Sum]).parse("sum 1 2 3")
 ```
 
 The declared command will be automatically mapped to a command:
+```text
+usage: calc [-h] {sum} ...
+
+positional arguments:
+  {sum}
+    sum
+
+optional arguments:
+  -h, --help  show this help message and exit
+```
+
 ```sh
 calc sum 1 2 3
 ```
