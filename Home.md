@@ -50,3 +50,6 @@ optional arguments:
 ```sh
 calc sum 1 2 3
 ```
+
+## Further Reading
+More details of constructing more complex command can be found in the next pages of this wiki. See (class attributes)[https://github.com/ybubnov/flagparse/wiki/Class-Attributes] for more details on available options for commands.
