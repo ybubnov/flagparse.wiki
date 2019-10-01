@@ -34,7 +34,7 @@ class Status(flagparse.SubCommand):
     help = "displays paths that have differences between the file index..."
 
     def handle(self, args: flagparse.Namespace) -> None:
-      # Process the status.
+        # Process the status.
 
 
 class Git(flagparse.Command):
