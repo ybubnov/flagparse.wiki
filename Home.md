@@ -12,6 +12,8 @@ class Calc(flagparse.Command):
 ```
 
 Declare optional sub-command for the main command through inheritance of the `flagparse.SubCommand` class and provide all necessary command options.
+
+Override the `handle` method to specify how the command will be handler by the application.
 ```py
 class Sum(flagparse.SubCommand):
     """Sub-command to handle numbers summation."""
