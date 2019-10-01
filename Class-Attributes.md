@@ -15,8 +15,8 @@ Design of Flagparse defines two primary classes `Command` and `SubCommand`. Clas
 - `description` — A sub-command description, short note to the sub-command.
 - `subcommands` — A list of sub-command types for this sub-command. Entries of this list should be types inherited from `SubCommand` class.
 
-## Sub-command Example:
-Here is an hypothetical example of `git` sub-command with usage of the previously mentioned attributes:
+## Usage Example:
+Here is an hypothetical example of `git` command with usage of the previously mentioned attributes:
 ```py
 class Status(flagparse.SubCommand):
 
