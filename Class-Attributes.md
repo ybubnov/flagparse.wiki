@@ -2,6 +2,8 @@ Flagparse allows to specify meta-information through the command class attribute
 
 Design of Flagparse defines two primary classes `Command` and `SubCommand`. Class `Command` is an entry-point of the application, additional functionality can be extended with sub-commands - instances `SubCommand` classes.
 
+NOTE: _arguments for both command and sub-command are completely compatible with [argparse](https://docs.python.org/3/library/argparse.html)._
+
 ## Command Attributes
 - `name` — An application name, this value will be shown in the help message.
 - `arguments` — Optional list of arguments of the application. Argument is a tuple of two elements: a list of aliases and argument options.
