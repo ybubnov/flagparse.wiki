@@ -14,3 +14,31 @@ Design of Flagparse defines two primary classes `Command` and `SubCommand`. Clas
 - `help` — A message that will be shown in the sub-command help screen.
 - `description` — A sub-command description, short note to the sub-command.
 - `subcommands` — A list of sub-command types for this sub-command. Entries of this list should be types inherited from `SubCommand` class.
+
+## Sub-command Example:
+Here is an hypothetical example of `git` sub-command with usage of the previously mentioned attributes:
+```py
+class Status(flagparse.SubCommand):
+
+    name = "status"
+    aliases = ["s", "stat"]
+    arguments = [
+        (["-s", "--short"],
+         dict(action="store_true",
+              help="give the output in the short-format.")),
+        (["-u", "--untracked-files"],
+         dict(metavar="METHOD",
+              type="str",
+              help="show untracked files."))]
+    description = "show the working tree status."
+    help = "displays paths that have differences between the file index..."
+
+
+class Git(flagparse.Command):
+
+    name = "git"
+    help = "the stupid content tracker"
+
+
+Git([Status]).parse()
+```
